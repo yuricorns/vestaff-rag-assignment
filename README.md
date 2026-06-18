@@ -190,3 +190,5 @@ Backed by SQL queries using GROUP BY, COUNT, AVG:
 - ChromaDB runs in-memory — embeddings reset on server restart
 - API key stored in code — use environment variables in production
 - Chunk size optimized for AWS agreement — may need tuning for other docs
+
+
